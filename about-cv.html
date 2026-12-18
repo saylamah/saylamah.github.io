@@ -173,7 +173,7 @@
         "@id": "https://saylamah.github.io/about-cv.html#webpage",
         "url": "https://saylamah.github.io/about-cv.html",
         "name": "Professional Profile, Evidence and Career — Dr. Ahmad Saylam",
-        "description": "Professional scientific and engineering profile, qualifications, evidence-backed capabilities and current employment, independent R&D through SCIENTAVIA, technology-development, consulting and collaboration directions of Dr. Ahmad Saylam.",
+        "description": "Professional scientific and engineering profile, qualifications and career history of Dr. Ahmad Saylam, including independent R&D through SCIENTAVIA, industrial projects, consulting and research collaboration.",
         "inLanguage": "en",
         "isPartOf": {
           "@id": "https://saylamah.github.io/#website"
@@ -548,6 +548,13 @@ button:focus-visible {
     .language-grid {
       grid-template-columns: repeat(4, minmax(0, 1fr));
     }
+
+    .qualification-grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      overflow-wrap: anywhere;
+    }
+
+    #cv, #professional-summary, #professional-evidence { scroll-margin-top: 100px; }
 
     .contact-grid {
       grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1001,7 +1008,7 @@ button:focus-visible {
       <div class="container hero-grid">
         <div>
           <p class="eyebrow">
-            Professional Profile · Evidence · Career Architecture
+            Professional profile and CV
           </p>
 
           <h1 id="profile-heading">
@@ -1014,19 +1021,19 @@ button:focus-visible {
           </p>
 
           <p class="hero-lead">
-            Combining applied physical chemistry, reactor and CFD modelling,
-            experimental validation and process engineering to investigate
-            technical bottlenecks, improve performance and support technology
-            development—from laboratory and pilot work to industrial implementation.
+            I help research teams and manufacturers identify why a process
+            underperforms, test improvements and assess whether laboratory
+            results will hold at pilot or industrial scale.
           </p>
 
           <div class="button-row">
-            <a class="button primary" href="#professional-summary">
-              View professional summary
+            <a class="button primary" href="#cv">
+              Download CV
             </a>
 
+            <a class="button secondary" href="#professional-summary">Professional summary</a>
             <a class="button secondary" href="selected-work.html">
-              View evidence-backed cases
+              Explore selected work
             </a>
 
             <a class="button secondary" href="#contact">
@@ -1047,7 +1054,7 @@ button:focus-visible {
           <ul class="profile-facts">
             <li>
               <strong>Location</strong>
-              <span>North Rhine-Westphalia, Germany</span>
+              <span>Duisburg, North Rhine-Westphalia, Germany</span>
             </li>
 
             <li>
@@ -1059,7 +1066,7 @@ button:focus-visible {
               <strong>Evidence base</strong>
               <span>
                 Publications, qualified references, academic credentials and
-                controlled professional records
+                professional records
               </span>
             </li>
 
@@ -1090,235 +1097,107 @@ button:focus-visible {
           </h2>
 
           <p>
-            My work connects physical chemistry, thermodynamics, chemical
-            kinetics, transport phenomena, reactor and CFD modelling,
-            experiments and process engineering. I focus on identifying
-            governing mechanisms and root causes, resolving development or
-            operating bottlenecks, defining practical improvements and testing
-            whether proposed solutions remain valid at the required scale.
+            My work spans combustion, engine emissions, thermochemical conversion,
+            fuel processing and industrial wastewater treatment. I combine
+            chemical kinetics, heat and mass transfer, reactor modelling and
+            computational fluid dynamics (CFD) with experimental measurements.
           </p>
-
           <p>
-            My professional experience spans academic research, industrial
-            R&amp;D, combustion and emissions, thermochemical processes,
-            fuel and oil processing, environmental applications, laboratory
-            and pilot development, customer-facing projects and technical leadership.
-          </p>
-
-          <p>
-            Development and optimization recommendations are evaluated for
-            technical feasibility, measurable performance, reproducibility,
-            operability, process safety, evidence quality, scale-dependent
-            risk and industrial value. Software verification, experimental
-            validation and field performance remain distinct evidence questions.
-          </p>
-
-          <p>
-            Where relevant, physics-informed review of AI-assisted analysis can
-            complement mechanistic models and experiments. Physical plausibility,
-            evidence quality, uncertainty and applicability limits remain
-            essential to sound engineering decisions.
+            I have led an energy research laboratory, supervised industrial
+            production and managed customer projects. These roles have shaped
+            how I assess changes to a process, from their effect on product
+            quality and safety to the cost of implementation.
           </p>
         </div>
 
         <aside class="summary-highlight">
-          <h3>Core professional proposition</h3>
-
+          <h3>From diagnosis to testing</h3>
           <p>
-            Effective troubleshooting and technology development require
-            chemistry, transport, equipment behaviour, operating conditions,
-            process bottlenecks, evidence quality and scale to be assessed together.
+            When a process falls short of its target, I examine whether the
+            cause lies in reaction rates, mixing, heat transfer, equipment
+            or measurement conditions. I then identify the tests that can
+            distinguish between these explanations.
           </p>
-
           <p>
-            Models, experiments, process concepts and pilot systems are
-            therefore treated as connected decision tools rather than isolated
-            technical activities. Verification of implementation is not treated
-            as a substitute for experimental or field validation.
+            I check model predictions and AI-assisted analyses against physical principles,
+            operating limits and experimental data. I assess uncertainty and identify
+            where additional measurements are needed before applying the results.
           </p>
         </aside>
       </div>
     </section>
 
-        <section id="professional-evidence" class="section muted" aria-labelledby="professional-evidence-heading">
+    <section class="section muted" id="cv" aria-labelledby="cv-heading">
       <div class="container">
         <div class="section-heading">
-          <p class="eyebrow">Professional evidence</p>
-          <h2 id="professional-evidence-heading">Claims are matched to the evidence that supports them</h2>
-          <p>
-            Academic records, qualified employment references, peer-reviewed publications,
-            public technical frameworks, repositories and controlled professional records
-            support different parts of the profile and are not treated as interchangeable
-            forms of validation. Software tests and reproducible execution demonstrate
-            implementation integrity; they do not by themselves establish physical or
-            industrial validation. Detailed professional cases are maintained in Selected Work,
-            while publication and repository evidence is maintained in Publications and
-            Research &amp; Tools.
-          </p>
+          <h2 id="cv-heading">Download my CV</h2>
+          <p>Choose your preferred language. Each CV is available as a PDF.</p>
         </div>
-
         <div class="button-row">
-          <a class="button secondary" href="selected-work.html">View evidence-backed cases</a>
-          <a class="button secondary" href="publications.html">View publication evidence</a>
-        </div>
-
-        <div class="evidence-note">
-          <p>
-            <strong>Public-scope boundary:</strong> this page presents a concise
-            professional profile, not a complete personnel file or project
-            archive. Employer-owned, customer-confidential and proprietary
-            technical information remains outside the public evidence layer.
-          </p>
+          <a class="button secondary" href="cv/CV_Ahmad_Saylam_EN.pdf" lang="en" hreflang="en" type="application/pdf" download>English (PDF)</a>
+          <a class="button secondary" href="cv/CV_Ahmad_Saylam_DE.pdf" lang="de" hreflang="de" type="application/pdf" download>Deutsch (PDF)</a>
+          <a class="button secondary" href="cv/CV_Ahmad_Saylam_FR.pdf" lang="fr" hreflang="fr" type="application/pdf" download>Français (PDF)</a>
+          <a class="button secondary" href="cv/CV_Ahmad_Saylam_AR.pdf" lang="ar" hreflang="ar" dir="rtl" type="application/pdf" download>العربية <bdi dir="ltr">(PDF)</bdi></a>
         </div>
       </div>
     </section>
 
-    
-
-    
-
-    <section
-      class="section"
-      aria-labelledby="career-heading"
-    >
+    <section class="section" aria-labelledby="career-heading">
       <div class="container">
         <div class="section-heading">
-          <p class="eyebrow">Professional development path</p>
-
-          <h2 id="career-heading">
-            A career developed across complementary technical scales
-          </h2>
-
-          <p>
-            The path combines fundamental research, computational science,
-            experimental development, process engineering and technical
-            project leadership.
-          </p>
+          <p class="eyebrow">Professional experience</p>
+          <h2 id="career-heading">Research leadership, production and process development</h2>
         </div>
 
+        <p>My research has also addressed pollutant formation in homogeneous charge compression ignition (HCCI) engines, nanoparticle inception and the analysis of chemical reaction networks.</p>
         <ol class="career-path">
           <li class="career-item">
             <article class="career-card">
-              <span class="career-phase">
-                Fundamental and doctoral research
-              </span>
-
-              <h3>Oxidation, autoignition and combustion chemistry</h3>
-
-              <p>
-                Doctoral-level research addressed the oxidation and
-                autoignition of alkanes, aromatic compounds and their mixtures
-                under elevated-pressure conditions, supported by detailed
-                chemical-kinetic modelling.
-              </p>
+              <span class="career-phase">SCIENTAVIA · Germany · Since October 2026</span>
+              <h3>Independent R&amp;D and technology development</h3>
+              <p>I develop open modelling tools, assess process technologies and plan validation studies. My independent work includes a pyrolysis modelling framework that helps engineers select models for different feedstocks and operating conditions. This work is separate from my earlier industrial plant projects.</p>
             </article>
           </li>
-
           <li class="career-item">
             <article class="career-card">
-              <span class="career-phase">
-                Combustion, emissions and particle research
-              </span>
-
-              <h3>Flames, engines, soot and pollutant formation</h3>
-
-              <p>
-                Subsequent work expanded into premixed and high-pressure
-                flames, HCCI systems, engine pollutant formation, soot and
-                nanoparticle inception, experimental diagnostics and
-                reaction-network analysis.
-              </p>
+              <span class="career-phase">Industrial project management · Germany · 2025–2026</span>
+              <h3>Technical project management and pilot development</h3>
+              <p>I managed customer projects, coordinated engineering teams and suppliers, and tracked schedules, budgets and quality requirements. I developed process concepts and test plans for applications including wastewater treatment and fuel upgrading.</p>
             </article>
           </li>
-
           <li class="career-item">
             <article class="career-card">
-              <span class="career-phase">
-                Industrial experimental development
-              </span>
-
-              <h3>Burner systems, instrumentation and emissions evaluation</h3>
-
-              <p>
-                Industrial R&amp;D work added test-rig integration, sensors,
-                acquisition and control interfaces, planned testing, technical
-                reporting and design-oriented interpretation.
-              </p>
+              <span class="career-phase">Process engineering · Germany · 2024</span>
+              <h3>Biomass pyrolysis and heat recovery</h3>
+              <p>I planned plant trials, analysed operating data and prepared process calculations and equipment specifications for biomass pyrolysis and biochar production.</p>
             </article>
           </li>
-
           <li class="career-item">
             <article class="career-card">
-              <span class="career-phase">
-                Thermochemical and process development
-              </span>
-
-              <h3>Pyrolysis, biomass, syngas and process concepts</h3>
-
-              <p>
-                The scope broadened to pyrolysis-process development, plant
-                trials, process calculations, technical documentation,
-                plant-concept engineering and wider thermochemical systems.
-                This professional plant-engineering experience is distinct from
-                later independent public pyrolysis-modelling development.
-              </p>
+              <span class="career-phase">Automotive R&amp;D · Germany · 2023–2024</span>
+              <h3>Burner testing and exhaust thermal management</h3>
+              <p>I helped integrate a burner test rig for cold-start exhaust heating. I analysed performance and emissions under different operating conditions to guide burner design and control adjustments.</p>
             </article>
           </li>
-
           <li class="career-item">
             <article class="career-card">
-              <span class="career-phase">
-                Industrial projects and technology development
-              </span>
-
-              <h3>Customer projects, coordination and applied engineering</h3>
-
-              <p>
-                Recent work combines project planning and control,
-                multidisciplinary coordination, customer and supplier
-                interfaces, technical assessment and the translation of
-                scientific principles into development decisions.
-              </p>
+              <span class="career-phase">University of Duisburg-Essen · Germany · 2016–2023</span>
+              <h3>Research Scientist – Combustion &amp; Reactive Systems</h3>
+              <p>As a Philipp Schwartz Fellow and later as a project researcher, I studied soot formation in high-pressure flames. I compared optical measurements with simulations to examine how burner design, heat transfer and species transport affect particle formation.</p>
             </article>
           </li>
-
           <li class="career-item">
             <article class="career-card">
-              <span class="career-phase">
-                Current independent phase · from October 2026
-              </span>
-
-              <h3>Independent R&amp;D and technology development through SCIENTAVIA</h3>
-
-              <p>
-                Since 1 October 2026, selected independent scientific and
-                engineering work is developed through SCIENTAVIA, including open
-                technical resources, modelling and validation frameworks,
-                R&amp;D support, technology-development collaboration and defined
-                consulting activities. This independent work complements,
-                rather than replaces, suitable employment, institutional
-                research and industrial collaboration pathways.
-              </p>
+              <span class="career-phase">Higher Institute for Applied Sciences and Technology (HIAST) · Syria · 1989–2016</span>
+              <h3>R&amp;D Project Leader, Research Scientist &amp; Lecturer</h3>
+              <p>I led research projects in physical chemistry, combustion and reactive flow. From 2007, I directed an energy research laboratory. I also taught physical chemistry, thermodynamics, combustion and chemical kinetics and supervised master’s and doctoral research.</p>
             </article>
           </li>
-
           <li class="career-item">
             <article class="career-card">
-              <span class="career-phase">
-                Current professional direction
-              </span>
-
-              <h3>Employment, institutional collaboration, R&amp;D leadership, specialist roles and defined consulting</h3>
-
-              <p>
-                The wider professional direction remains deliberately plural:
-                technically suitable employment and leadership or specialist
-                roles, institutional and industrial collaboration, selected
-                independent R&amp;D through SCIENTAVIA, and defined consulting
-                assignments requiring scientific depth, engineering judgement,
-                verification and validation discipline, process-development
-                capability and implementation awareness.
-              </p>
+              <span class="career-phase">Selm for Trade and Industry Co. and other industrial companies · Syria · 1991–2012</span>
+              <h3>Deputy Manager – Production Operations &amp; Technical Consulting</h3>
+              <p>Alongside my work at HIAST, I worked part-time in production supervision and technical consulting for detergent, chemical, packaged food and dairy manufacturers. I investigated how formulations and operating conditions affected product quality and cost, and worked with suppliers and customers to resolve production issues.</p>
             </article>
           </li>
         </ol>
@@ -1336,46 +1215,30 @@ button:focus-visible {
           <p class="eyebrow">Qualifications and professional development</p>
 
           <h2 id="qualifications-heading">
-            Academic foundation supported by continuing professional learning
+            Education and professional training
           </h2>
         </div>
 
         <div class="qualification-grid">
           <article class="qualification-card">
-            <strong>Doctorate</strong>
-
-            <p>
-              Physical chemistry, with research in oxidation, autoignition and
-              detailed chemical kinetics.
-            </p>
+            <strong>Doctorate in Physical Chemistry</strong>
+            <p>Université d’Artois, France, 2005. I modelled the oxidation and autoignition of alkanes, aromatic compounds and their mixtures at high pressure.</p>
           </article>
-
           <article class="qualification-card">
-            <strong>Postgraduate Diploma</strong>
-
-            <p>
-              Energetics, supporting the connection of scientific analysis
-              with energy and process systems.
-            </p>
+            <strong>Postgraduate Diploma (DEA)</strong>
+            <p>Energetics and heat transfer, École Centrale Paris, France, 1995.</p>
           </article>
-
           <article class="qualification-card">
             <strong>Bachelor of Science</strong>
-
-            <p>
-              Foundational scientific education supporting later research and
-              engineering development.
-            </p>
+            <p>Physics and chemistry, University of Aleppo, Syria, 1989.</p>
           </article>
-
           <article class="qualification-card">
-            <strong>Project-Management Training</strong>
-
-            <p>
-              Documented training covering classical, agile and hybrid project
-              approaches; presented as training rather than formal
-              certification.
-            </p>
+            <strong>Project management</strong>
+            <p>KAP-3 Expert training in traditional, agile and hybrid project management, Skilldrops GmbH, Germany, 2025.</p>
+          </article>
+          <article class="qualification-card">
+            <strong>Occupational health and safety management</strong>
+            <p>Completed 160 teaching units at alfatraining, Germany, in 2026 (Arbeitsschutzmanagementbeauftragter). Topics included ISO 45001, risk assessment, integrated management systems and safety audits.</p>
           </article>
         </div>
       </div>
@@ -1397,7 +1260,7 @@ button:focus-visible {
         <div class="language-grid">
           <article class="language-card">
             <strong>Arabic</strong>
-            <span>Professional and general communication</span>
+            <span>Native language</span>
           </article>
 
           <article class="language-card">
@@ -1418,6 +1281,23 @@ button:focus-visible {
       </div>
     </section>
 
+    <section id="professional-evidence" class="section" aria-labelledby="professional-evidence-heading">
+      <div class="container">
+        <div class="section-heading">
+          <h2 id="professional-evidence-heading">Selected projects and publications</h2>
+          <p>Employment references document my responsibilities. Publications describe scientific methods and findings. Software tests help verify implementation. Assessing physical and industrial performance requires representative experimental or field data.</p>
+        </div>
+        <div class="button-row">
+          <a class="button secondary" href="selected-work.html">View case studies</a>
+          <a class="button secondary" href="publications.html">Browse publications</a>
+          <a class="button secondary" href="research-tools.html">Explore research tools</a>
+        </div>
+        <div class="evidence-note">
+          <p>I share only non-confidential examples. Employer-owned materials, customer data and proprietary designs remain private.</p>
+        </div>
+      </div>
+    </section>
+
     <section
       class="section"
       aria-labelledby="direction-heading"
@@ -1432,19 +1312,10 @@ button:focus-visible {
             </h2>
 
             <p>
-              I am open to selected permanent or contract roles,
-              specialist scientific and process-engineering positions,
-              project-based R&amp;D and technology-development collaboration,
-              visiting-scientist or expert appointments, and defined consulting
-              assignments. Independent work through SCIENTAVIA complements
-              these employment, industrial and institutional pathways.
-            </p>
-
-            <p>
-              Each opportunity is evaluated according to technical fit,
-              evidence maturity and quality, implementation feasibility,
-              confidentiality, intellectual-property boundaries and realistic
-              professional, collaborative or commercial value.
+              I welcome permanent and contract roles in research, process engineering,
+              technology development and technical project management. I am also
+              interested in visiting-scientist appointments, funded R&amp;D partnerships
+              and consulting assignments through SCIENTAVIA. I assess the technical scope, available evidence, confidentiality requirements and intellectual property rights before accepting an assignment.
             </p>
 
             <div class="button-row">
@@ -1498,8 +1369,7 @@ button:focus-visible {
             Employers, technical leaders, research institutions and industrial
             partners are welcome to discuss suitable employment, contract roles,
             technical problem-solving, process development, validation, scale-up
-            or appropriate collaboration. A detailed CV or selected
-            non-confidential evidence can be shared when relevant.
+            or appropriate collaboration. You can <a href="#cv">download my CV</a> or request further information about relevant experience.
           </p>
         </div>
 
