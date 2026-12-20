@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://saylamah.github.io/sitemap.xml
+Sitemap: https://scientavia.com/sitemap.xml
