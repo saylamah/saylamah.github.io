@@ -419,6 +419,37 @@
       .method-grid { grid-template-columns: 1fr; }
       .footer-grid { flex-direction: column; }
     }
+  
+    /* SCIENTAVIA identity — match the publication detail pages. */
+    .site-header .brand{min-width:0}
+    .site-header .brand > span{min-width:0}
+    .site-header .brand img{width:58px;height:44px;object-fit:contain;flex:0 0 auto}
+    .site-header .brand strong{
+      color:var(--navy);
+      font-size:1.02rem;
+      letter-spacing:.045em;
+      font-weight:800;
+      line-height:1.25;
+    }
+    .site-header .brand small{
+      display:block;
+      color:var(--muted);
+      font-size:.76rem;
+      line-height:1.3;
+      letter-spacing:normal;
+      text-transform:none;
+      overflow-wrap:break-word;
+    }
+    .site-header .brand-descriptor{display:inline}
+    .site-header .nav-toggle{flex:0 0 auto}
+    .site-footer .footer-grid > div:first-child > strong{color:#fff;letter-spacing:.03em}
+    @media(max-width:520px){
+      .site-header .header-inner{gap:.8rem}
+      .site-header .brand{gap:.55rem}
+      .site-header .brand img{width:50px;height:38px}
+      .site-header .brand small{font-size:.72rem}
+      .site-header .brand-descriptor{display:none}
+    }
   </style>
 </head>
 
@@ -427,18 +458,18 @@
 
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="../index.html" aria-label="Dr. Ahmad Saylam home">
+      <a class="brand" href="../index.html" aria-label="SCIENTAVIA homepage">
         <img
           src="../global-tech-orbit-logo.png"
           alt=""
           width="58"
           height="44"
           aria-hidden="true"
-          style="width:58px;height:44px;object-fit:contain;flex:0 0 auto"
+         
         >
         <span>
-          <strong>Dr. Ahmad Saylam</strong>
-          <small>Science · Engineering · Scale-Up</small>
+          <strong>SCIENTAVIA</strong>
+          <small>Dr. Ahmad Saylam<span class="brand-descriptor"> · Applied Science &amp; Engineering</span></small>
         </span>
       </a>
 
@@ -453,6 +484,7 @@
         <a href="../publications.html">Publications</a>
         <a href="../about-cv.html">About</a>
         <a href="../consulting.html">Consulting</a>
+        <a href="../consulting.html#contact">Contact</a>
       </nav>
     </div>
   </header>
@@ -731,8 +763,8 @@
   <footer class="site-footer">
     <div class="container footer-grid">
       <div>
-        <strong>Dr. Ahmad Saylam</strong>
-        <p>R&amp;D · Process &amp; Technology Development · Modelling · Verification · Validation · Scale-Up</p>
+        <strong>SCIENTAVIA</strong>
+        <p>Dr. Ahmad Saylam · R&amp;D · Process &amp; Technology Development · Modelling · Verification · Validation · Scale-Up</p>
       </div>
 
       <div>
